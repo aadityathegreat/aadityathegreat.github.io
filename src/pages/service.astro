@@ -1,0 +1,205 @@
+---
+import Base from "../layouts/Base.astro";
+import Contact from "../components/Contact.astro";
+
+const title = "Service and Leadership — Aaditya Ananth";
+const description =
+  "The service and leadership work I did through high school, and what I want to keep doing at UT.";
+
+// NSC 107J e-portfolio Part 5 (2026-11-04), the third supporting page.
+// Every fact traces to library/resume/master.md (Leadership & Activities and
+// Community Service & Outreach). Nothing here may claim more than master.md does.
+// Reverse chronological, most recent first, as the assignment asks.
+const experience = [
+  {
+    id: "red-cross",
+    org: "American Red Cross club",
+    place: "Prosper High School, Prosper, TX",
+    when: "Jun 2023 to May 2026",
+    status: "member, then vice president",
+    body: [
+      "I joined as a general member and served as vice president in my junior and senior years. As a member I helped raise money for more than 1,000 vaccines through Vaccinate a Village and helped coordinate a Relay for Life with more than 500 participants.",
+      "As vice president I got volunteers out for donation drives, hosted career exploration fairs, and donated blood myself.",
+      "Over high school I logged more than 500 service hours, which earned the Presidential and Congressional Volunteer Service Gold Awards and the GLOW National Volunteer Award.",
+    ],
+  },
+  {
+    id: "tutoring",
+    org: "Volunteer tutor",
+    place: "Prosper High School, Prosper, TX",
+    when: "Sep 2023 to May 2026",
+    status: "about 2 hours a week",
+    body: [
+      "I tutored AP Calculus AB and BC, Multivariable Calculus, AP Biology and AP Physics. Over three years that came to more than 50 students, mostly working through exam prep.",
+      "Explaining something to someone who's stuck on it is the fastest way I know to find out whether I actually understand it.",
+    ],
+  },
+  {
+    id: "debate",
+    org: "Prosper Policy Debate",
+    place: "Prosper High School, Prosper, TX",
+    when: "Aug 2022 to May 2026",
+    status: "founder and captain",
+    body: [
+      "Prosper didn't have a policy debate team, so I started one. I ran research sessions and evidence-cutting workshops and gave lectures on how policy arguments are built, then turned those into practice routines the team could reuse.",
+      "I qualified for TFA State three times and helped train four new state qualifiers.",
+    ],
+  },
+  {
+    id: "tennis-courts",
+    org: "Ace for Prosper",
+    place: "Prosper, TX",
+    when: "Aug 2022 to May 2024",
+    status: "co-founder and president",
+    body: [
+      "Our town didn't have enough public tennis courts. We collected 224 signatures, organized a rally of more than 100 people, and had volunteers record how the existing courts were being used.",
+      "I drafted a maintenance and access plan and presented it to the Prosper Town Council, which put it on the council docket. After working with district officials, four new public courts were built at Richland High School.",
+    ],
+  },
+  {
+    id: "meal-service",
+    org: "Plano City Council community meal service",
+    place: "Plano, TX",
+    when: "Oct 2022 to Apr 2023",
+    status: "volunteer",
+    body: [
+      "I collected more than 100 grocery items, helped with the donation logistics, and served more than 40 unhoused residents through the meal service.",
+    ],
+  },
+];
+
+const goals = [
+  {
+    k: "Service at UT",
+    v: "Find a service organization on campus and stay with it long enough to take on real responsibility, not only show up for events.",
+  },
+  {
+    k: "Patient-facing",
+    v: "Lean my volunteering toward health care, so service hours and clinical hours start to overlap.",
+  },
+  {
+    k: "Teaching",
+    v: "Keep tutoring or mentoring in some form, since it's the part of high school I'd most want to carry over.",
+  },
+  {
+    k: "A running log",
+    v: "Write down hours and what I did as they happen, the same way I'm tracking clinical time.",
+  },
+];
+---
+
+<Base title={title} description={description} path="/service">
+  <header class="page-head">
+    <h1>Service and Leadership</h1>
+    <p class="lede">
+      Most of what I did outside class in high school came down to seeing something missing and
+      organizing people to fix it. This page keeps track of that work and what I want to keep
+      doing in college.
+    </p>
+  </header>
+
+  <section class="section" aria-labelledby="so-far">
+    <h2 class="section-head" id="so-far">So far</h2>
+
+    {
+      experience.map((e) => (
+        <article class="entry" id={e.id}>
+          <div class="entry-rail">
+            <span>{e.when}</span>
+            <span class="sep">·</span>
+            <span class="entry-note">{e.status}</span>
+          </div>
+          <div>
+            <h3>{e.org}</h3>
+            <p class="quiet">{e.place}</p>
+            {e.body.map((para) => (
+              <p>{para}</p>
+            ))}
+          </div>
+        </article>
+      ))
+    }
+  </section>
+
+  <section class="section" aria-labelledby="next">
+    <h2 class="section-head" id="next">Next</h2>
+    <dl class="facts">
+      {
+        goals.map((g) => (
+          <div class="fact">
+            <dt>{g.k}</dt>
+            <dd>{g.v}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="section" aria-labelledby="learned">
+    <h2 class="section-head" id="learned">What I took from it</h2>
+    <p>
+      The tennis courts taught me that most change is slow, boring work. It took signatures, data,
+      a written plan and a lot of follow-up before anything got built. Debate and tutoring taught
+      me that the best way to lead a group is to make the people in it better at the thing, not to
+      be the best one in the room.
+    </p>
+    <p>
+      I want to bring that into medicine, where so much of the work is teams and patients who need
+      things explained clearly. My clinical time so far is on the
+      <a href="/clinical">healthcare experience page</a>.
+    </p>
+  </section>
+
+  <Contact lead="If you know of a service organization at UT that could use another person, I'd like to hear about it." />
+</Base>
+
+<style>
+  .page-head {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .page-head h1 {
+    margin-bottom: var(--space-sm);
+  }
+
+  .facts {
+    margin: 0;
+    max-width: var(--measure);
+  }
+
+  .fact {
+    padding: var(--space-md) 0;
+    border-top: 1px solid var(--rule-faint);
+  }
+
+  .fact:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .fact dt {
+    font-weight: 600;
+    font-size: 0.9375rem;
+    color: var(--muted);
+    margin-bottom: var(--space-2xs);
+  }
+
+  .fact dd {
+    margin: 0;
+    color: var(--ink-dim);
+  }
+
+  @media (min-width: 40rem) {
+    .fact {
+      display: grid;
+      grid-template-columns: 8rem 1fr;
+      gap: var(--space-lg);
+      align-items: baseline;
+    }
+
+    .fact dt {
+      margin-bottom: 0;
+      text-align: right;
+    }
+  }
+</style>
