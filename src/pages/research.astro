@@ -11,6 +11,22 @@ const description =
 // Nothing gets added to this list that is not on one of those two.
 const experience = [
   {
+    id: "wearable",
+    org: "Wearable biosensing lab",
+    place: "UT Austin",
+    when: "Sep 2026 to present",
+    status: "undergraduate researcher",
+    body: ["I work on a wearable biosensor prototype, including its enclosure."],
+  },
+  {
+    id: "neurotech",
+    org: "Longhorn Neurotech, Neurable project",
+    place: "UT Austin",
+    when: "Sep 2026 to present",
+    status: "research team member",
+    body: ["I verified methods across more than 10 auditory EEG studies and drafted sections of the study procedure."],
+  },
+  {
     id: "neurology-access",
     org: "AP Research and Career Independent Study",
     place: "with Cook Children's Medical",
@@ -36,7 +52,7 @@ const experience = [
     org: "Medical City Plano, Neuro ICU",
     place: "Plano, TX",
     when: "Jun to Aug 2024",
-    status: "volunteer to intern",
+    status: "volunteer",
     body: [
       "Checked more than 500 patient charts for accuracy across teams and cut redundant steps out of the documentation workflow, which brought patient update times down.",
       "Bedside support during stroke and end of life cases. This is where the rehabilitation questions stopped being academic for me.",
@@ -51,6 +67,18 @@ const experience = [
 // navigation on mobile where the page is long. Every line is drawn from the
 // entries below, so it can never drift into a claim the page does not support.
 const index = [
+  {
+    href: "#wearable",
+    when: "Sep 2026 to present",
+    what: "Wearable biosensing lab",
+    gloss: "prototype work at UT Austin",
+  },
+  {
+    href: "#neurotech",
+    when: "Sep 2026 to present",
+    what: "Longhorn Neurotech",
+    gloss: "research and procedure work on the Neurable project",
+  },
   {
     href: "#device",
     when: "Jun to Jul 2025",
@@ -109,7 +137,7 @@ const index = [
   </header>
 
   <section class="section" aria-labelledby="flagship">
-    <h2 class="section-head" id="flagship">Most recent</h2>
+    <h2 class="section-head" id="flagship">Stroke-aide project</h2>
 
     <div class="entry" id="device">
       <div class="entry-rail">
@@ -138,15 +166,9 @@ const index = [
 
         <MotorTrace />
 
-        <figure class="figure">
-          <div class="figure-pending">
-            Photograph of the device pending. Drop it in <code>public/img/</code> and swap this block.
-          </div>
-        </figure>
-
         <p>
           <a href="https://github.com/aadityathegreat/stroke-fine-motor-rehab"
-            >Firmware and analysis code on GitHub</a
+            >Firmware on GitHub</a
           >
         </p>
       </div>
@@ -154,7 +176,7 @@ const index = [
   </section>
 
   <section class="section" aria-labelledby="before">
-    <h2 class="section-head" id="before">Before that</h2>
+    <h2 class="section-head" id="before">More experience</h2>
 
     {
       experience.map((e) => (

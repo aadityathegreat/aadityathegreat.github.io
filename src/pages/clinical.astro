@@ -4,23 +4,22 @@ import Contact from "../components/Contact.astro";
 
 const title = "Healthcare Experience — Aaditya Ananth";
 const description =
-  "My clinical time so far, an EMT course and a Neuro ICU, and the patient-contact hours I'm working toward.";
+  "My EMT training, time in a Neuro ICU, and the patient-contact hours I'm working toward.";
 
 // NSC 107J e-portfolio Part 3 (2026-10-06), the healthcare-experience supporting page.
 // Every dated fact traces to library/resume/master.md, memory/wiki/entities/emt-program.md
-// or projects/premed-log/STATE.md. The EMT line stays "in progress, not yet certified"
-// until the NREMT result and the Idaho license actually exist (claims rule, master.md).
+// or projects/premed-log/STATE.md. Texas certification stays pending until DSHS issues it.
 // Reverse chronological, most recent first, as the assignment asks.
 const experience = [
   {
     id: "emt",
-    org: "EMT course and clinical rotation",
-    place: "RC Health Services EMS Academy, with ambulance shifts at Allegiance Mobile Health, Carrollton, TX",
-    when: "May 2026 to present",
-    status: "in progress, not yet certified",
+    org: "EMT training and clinical rotations",
+    place: "RC Health Services EMS Academy",
+    when: "May to Aug 2026",
+    status: "course completed",
     body: [
-      "I finished the clinical rotation in August 2026. That was two 12-hour ambulance shifts, 24 hours in all, working under a preceptor and writing four patient care reports.",
-      "The NREMT exam is still ahead of me, so I'm not certified yet and I'm not calling myself an EMT until I am.",
+      "I finished the academy on August 20, 2026. On August 14 and 15, I completed 24 hours of supervised ambulance shifts at Allegiance Mobile Health in Carrollton, Texas, and wrote four patient care reports.",
+      "I passed the NREMT exam and became a Nationally Registered EMT on November 10, 2026. I've applied for Texas certification by reciprocity and completed fingerprinting. My application is pending with Texas DSHS.",
     ],
   },
   {
@@ -28,7 +27,7 @@ const experience = [
     org: "Medical City Plano, Neuro ICU",
     place: "Plano, TX",
     when: "Jun to Aug 2024",
-    status: "volunteer to intern",
+    status: "volunteer",
     body: [
       "Sixteen hours a week for eight weeks. I gave bedside support during stroke and end of life cases, helping physicians and nurses with monitoring and care.",
       "I also checked more than 500 patient charts for accuracy and trained the incoming volunteers on sanitation, charting and equipment setup.",
@@ -39,8 +38,8 @@ const experience = [
 
 const goals = [
   {
-    k: "NREMT",
-    v: "Pass the exam and finish the course, so the EMT work counts as a credential and not only as hours.",
+    k: "Ambulance work",
+    v: "Once my Texas certification comes through, I want to get more hours on an ambulance.",
   },
   {
     k: "Clinical volunteering",
