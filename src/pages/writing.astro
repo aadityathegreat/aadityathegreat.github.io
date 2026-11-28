@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Reflection from "../components/Reflection.astro";
 
 const title = "Writing — Aaditya Ananth";
 const description = "Notes and short pieces.";
@@ -7,10 +8,8 @@ const description = "Notes and short pieces.";
 /**
  * SCAFFOLD. Not linked from the nav yet, and that is deliberate.
  *
- * An empty /writing linked from every page costs more credibility than no
- * /writing at all, because it advertises a habit that is not there. So this page
- * exists, is styled, and is ready, but nobody can find it until there is at least
- * one real post.
+ * The e-portfolio reflection is available here by URL. Keep the page out
+ * of the nav until it has a standalone post.
  *
  * To turn it on: add { href: "/writing", label: "Writing" } to the nav array in
  * src/layouts/Base.astro, and add a door on the home page.
@@ -29,9 +28,7 @@ const posts: { title: string; date: string; blurb: string; href: string }[] = []
   </header>
 
   {
-    posts.length === 0 ? (
-      <p class="empty">Nothing here yet.</p>
-    ) : (
+    posts.length > 0 && (
       <ul class="posts">
         {posts.map((p) => (
           <li>
@@ -43,6 +40,17 @@ const posts: { title: string; date: string; blurb: string; href: string }[] = []
       </ul>
     )
   }
+
+  <Reflection>
+    <!-- DRAFT: sources library/resume/master.md:358-373 -->
+    <p>
+      For Ace for Prosper, I drafted a plan for public tennis courts and presented it to the Town
+      Council. We had signatures and data on how people used the existing courts. The plan had to
+      cover what would happen after the new courts went in, too. Who would use them? How would
+      they be maintained? The data showed what was happening at the courts. Putting the plan in
+      writing gave the council something specific to act on.
+    </p>
+  </Reflection>
 </Base>
 
 <style>
@@ -52,10 +60,6 @@ const posts: { title: string; date: string; blurb: string; href: string }[] = []
 
   .page-head h1 {
     margin-bottom: var(--space-sm);
-  }
-
-  .empty {
-    color: var(--muted);
   }
 
   .posts {

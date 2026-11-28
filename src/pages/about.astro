@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Reflection from "../components/Reflection.astro";
 import Contact from "../components/Contact.astro";
 
 const title = "About — Aaditya Ananth";
@@ -77,6 +78,22 @@ const now = [
       {now.map((item) => <li>{item}</li>)}
     </ul>
   </section>
+
+  <Reflection>
+    <p>
+      My support team is made up of my family, close friends, and people at UT, and all of them
+      help me out in different ways on my path to working in healthcare. My family is my main
+      support system. Whenever I get super stressed out, calling them helps me calm down and
+      remember why I wanted to do this in the first place. My friends and study partners are the
+      ones in the trenches with me every day. We pull late nights studying together, work on
+      projects, and just vent to each other when classes get tough, which makes everything feel
+      way less overwhelming.
+    </p>
+    <p>
+      Then I have my professors and mentors at UT who help me out with research, give me honest
+      feedback, and guide me when I have big academic or career choices to make.
+    </p>
+  </Reflection>
 
   <Contact lead="Happy to talk about any of the above." />
 </Base>
