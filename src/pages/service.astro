@@ -29,6 +29,17 @@ const experience = [
     body: ["On an eight-hour festival medical shift, I supported patients by distributing water and keeping their companions informed."],
   },
   {
+    id: "tutoring",
+    org: "Volunteer tutor",
+    place: "Prosper High School, Prosper, TX",
+    when: "Sep 2023 to May 2026",
+    status: "about 2 hours a week",
+    body: [
+      "I tutored AP Calculus AB and BC, Multivariable Calculus, AP Biology and AP Physics. Over three years that came to more than 50 students, mostly working through exam prep.",
+      "Explaining something to someone who's stuck on it is the fastest way I know to find out whether I actually understand it.",
+    ],
+  },
+  {
     id: "red-cross",
     org: "American Red Cross club",
     place: "Prosper High School, Prosper, TX",
@@ -41,14 +52,13 @@ const experience = [
     ],
   },
   {
-    id: "tutoring",
-    org: "Volunteer tutor",
-    place: "Prosper High School, Prosper, TX",
-    when: "Sep 2023 to May 2026",
-    status: "about 2 hours a week",
+    id: "meal-service",
+    org: "Plano City Council community meal service",
+    place: "Plano, TX",
+    when: "Oct 2022 to Apr 2023",
+    status: "volunteer",
     body: [
-      "I tutored AP Calculus AB and BC, Multivariable Calculus, AP Biology and AP Physics. Over three years that came to more than 50 students, mostly working through exam prep.",
-      "Explaining something to someone who's stuck on it is the fastest way I know to find out whether I actually understand it.",
+      "I collected more than 100 grocery items, helped with the donation logistics, and served more than 40 unhoused residents through the meal service.",
     ],
   },
   {
@@ -71,16 +81,6 @@ const experience = [
     body: [
       "Our town didn't have enough public tennis courts. We collected 224 signatures, organized a rally of more than 100 people, and had volunteers record how the existing courts were being used.",
       "I drafted a maintenance and access plan and presented it to the Prosper Town Council, which put it on the council docket. After working with district officials, four new public courts were built at Richland High School.",
-    ],
-  },
-  {
-    id: "meal-service",
-    org: "Plano City Council community meal service",
-    place: "Plano, TX",
-    when: "Oct 2022 to Apr 2023",
-    status: "volunteer",
-    body: [
-      "I collected more than 100 grocery items, helped with the donation logistics, and served more than 40 unhoused residents through the meal service.",
     ],
   },
 ];
@@ -113,6 +113,9 @@ const goals = [
       organizing people to fix it. This page keeps track of that work and what I want to keep
       doing in college.
     </p>
+    <p>
+      I want my medical school application to show where I’ve been useful to other people over time. For me, that means taking on a job a group needs done and coming back often enough for people to count on me.
+    </p>
   </header>
 
   <section class="section" aria-labelledby="so-far">
@@ -136,20 +139,6 @@ const goals = [
         </article>
       ))
     }
-  </section>
-
-  <section class="section" aria-labelledby="next">
-    <h2 class="section-head" id="next">Next</h2>
-    <dl class="facts">
-      {
-        goals.map((g) => (
-          <div class="fact">
-            <dt>{g.k}</dt>
-            <dd>{g.v}</dd>
-          </div>
-        ))
-      }
-    </dl>
   </section>
 
   <section class="section" aria-labelledby="learned">
@@ -183,6 +172,20 @@ const goals = [
       instead of centering stories that only work if you already have the connection.
     </p>
   </Reflection>
+
+  <section class="section" aria-labelledby="next">
+    <h2 class="section-head" id="next">Next</h2>
+    <dl class="facts">
+      {
+        goals.map((g) => (
+          <div class="fact">
+            <dt>{g.k}</dt>
+            <dd>{g.v}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
 
   <Contact lead="Happy to talk about service and leadership at UT." />
 </Base>

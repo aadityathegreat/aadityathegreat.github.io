@@ -28,6 +28,27 @@ const experience = [
     body: ["I verified methods across more than 10 auditory EEG studies and drafted sections of the study procedure."],
   },
   {
+    id: "youth-path",
+    org: "Youth Path Foundation",
+    place: "Frisco, TX",
+    when: "Aug 2025 to May 2026",
+    status: "research intern",
+    body: [
+      "PCR and gel electrophoresis on more than 30 DNA samples, supporting neurology and cytogenetics work.",
+    ],
+  },
+  {
+    id: "device",
+    org: "A stroke-aide device for pianists",
+    place: "UT Austin · Freshman Research Initiative, High School Research Academy",
+    when: "Jun to Jul 2025",
+    status: "completed",
+    body: [
+      "Playing the piano asks a hand to do something precise and repeatable, which makes it a useful place to watch fine motor control. I led a student team that built a device that reads what a pianist's hands are doing, with a force sensor under each key and a microcontroller sampling them while you play. It came in at 99.7% accuracy in lab testing.",
+      "We ran experiments with more than 30 participants to check that the device measured what it claimed to. Patrick Benfield and Rhiannon Morris mentored the research design and the analysis. The project took top presentation recognition at the end of the program.",
+    ],
+  },
+  {
     id: "neurology-access",
     org: "AP Research and Career Independent Study",
     place: "with Cook Children's Medical",
@@ -39,21 +60,11 @@ const experience = [
     ],
   },
   {
-    id: "youth-path",
-    org: "Youth Path Foundation",
-    place: "Frisco, TX",
-    when: "Aug 2025 to May 2026",
-    status: "research intern",
-    body: [
-      "PCR and gel electrophoresis on more than 30 DNA samples, supporting neurology and cytogenetics work.",
-    ],
-  },
-  {
     id: "neuro-icu",
     org: "Medical City Plano, Neuro ICU",
     place: "Plano, TX",
     when: "Jun to Aug 2024",
-    status: "volunteer",
+    status: "Volunteer",
     body: [
       "Checked more than 500 patient charts for accuracy across teams and cut redundant steps out of the documentation workflow, which brought patient update times down.",
       "Bedside support during stroke and end of life cases. This is where the rehabilitation questions stopped being academic for me.",
@@ -81,6 +92,12 @@ const index = [
     gloss: "research and procedure work on the Neurable project",
   },
   {
+    href: "#youth-path",
+    when: "Aug 2025 to May 2026",
+    what: "Youth Path Foundation",
+    gloss: "PCR and gel electrophoresis on more than 30 DNA samples",
+  },
+  {
     href: "#device",
     when: "Jun to Jul 2025",
     what: "A stroke-aide device for pianists",
@@ -91,12 +108,6 @@ const index = [
     when: "Aug 2024 to May 2026",
     what: "Neurology access across Texas",
     gloss: "a nine month cross-sectional study, with Cook Children's Medical",
-  },
-  {
-    href: "#youth-path",
-    when: "Aug 2025 to May 2026",
-    what: "Youth Path Foundation",
-    gloss: "PCR and gel electrophoresis on more than 30 DNA samples",
   },
   {
     href: "#neuro-icu",
@@ -118,6 +129,10 @@ const index = [
       someone is actually getting better?
     </p>
 
+    <p>
+      For a medical school application, I want to be able to explain the question a project asked and show where I helped answer it. On the piano project, that meant figuring out what the force under a key could tell us about a hand’s movement.
+    </p>
+
     <nav class="head-index" aria-label="What is on this page">
       <ol>
         {
@@ -137,47 +152,8 @@ const index = [
     </p>
   </header>
 
-  <section class="section" aria-labelledby="flagship">
-    <h2 class="section-head" id="flagship">Stroke-aide project</h2>
-
-    <div class="entry" id="device">
-      <div class="entry-rail">
-        <span>Jun to Jul 2025</span>
-        <span class="sep">·</span>
-        <span>UT Austin</span>
-        <span class="sep">·</span>
-        <span class="entry-note">completed</span>
-      </div>
-
-      <div>
-        <h3>A stroke-aide device for pianists</h3>
-        <p class="quiet">Freshman Research Initiative, High School Research Academy</p>
-        <p>
-          Playing the piano asks a hand to do something precise and repeatable, which makes it a
-          useful place to watch fine motor control. I led a student team that built a device that reads
-          what a pianist's hands are doing, with a force sensor under each key and a microcontroller sampling them
-          while you play. It came in at 99.7% accuracy in lab testing.
-        </p>
-        <p>
-          We ran experiments with more than 30 participants to check that the device measured what it
-          claimed to. Patrick Benfield and Rhiannon Morris mentored
-          the research design and the analysis. The project took top presentation recognition at the
-          end of the program.
-        </p>
-
-        <MotorTrace />
-
-        <p>
-          <a href="https://github.com/aadityathegreat/stroke-fine-motor-rehab"
-            >Firmware on GitHub</a
-          >
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="before">
-    <h2 class="section-head" id="before">More experience</h2>
+  <section class="section" aria-labelledby="experience">
+    <h2 class="section-head" id="experience">Research experience</h2>
 
     {
       experience.map((e) => (
@@ -193,6 +169,16 @@ const index = [
             {e.body.map((para) => (
               <p>{para}</p>
             ))}
+            {e.id === "device" && (
+              <>
+                <MotorTrace />
+                <p>
+                  <a href="https://github.com/aadityathegreat/stroke-fine-motor-rehab">
+                    Firmware on GitHub
+                  </a>
+                </p>
+              </>
+            )}
           </div>
         </article>
       ))
@@ -206,6 +192,13 @@ const index = [
       up and stick with something.
     </p>
   </Reflection>
+
+  <section class="section" aria-labelledby="next">
+    <h2 class="section-head" id="next">Next</h2>
+    <p>
+      Next, I want to get better at planning a test before I build anything. For the wearable project, I’d like to get clearer on how I’ll tell if a change to the enclosure actually improves the readings. I also want to practice explaining that decision to someone who wasn’t in the lab with me.
+    </p>
+  </section>
 
   <Contact lead="If any of this overlaps with what your lab works on, I'd like to hear about it." />
 </Base>

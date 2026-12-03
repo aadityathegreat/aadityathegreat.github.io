@@ -9,7 +9,7 @@ const description =
 
 // NSC 107J e-portfolio Part 3 (2026-10-06), the healthcare-experience supporting page.
 // Every dated fact traces to library/resume/master.md, memory/wiki/entities/emt-program.md
-// or projects/premed-log/STATE.md. Texas certification stays pending until DSHS issues it.
+// or projects/premed-log/STATE.md.
 // Reverse chronological, most recent first, as the assignment asks.
 const experience = [
   {
@@ -20,7 +20,7 @@ const experience = [
     status: "course completed",
     body: [
       "I finished the academy on August 20, 2026. On August 14 and 15, I completed 24 hours of supervised ambulance shifts at Allegiance Mobile Health in Carrollton, Texas, and wrote four patient care reports.",
-      "I passed the NREMT exam and became a Nationally Registered EMT on November 10, 2026. I've applied for Texas certification by reciprocity and completed fingerprinting. My application is pending with Texas DSHS.",
+      "I passed the NREMT exam and became a Nationally Registered EMT on November 10, 2026. Texas issued my EMT certification on November 30, 2026.",
     ],
   },
   {
@@ -28,7 +28,7 @@ const experience = [
     org: "Medical City Plano, Neuro ICU",
     place: "Plano, TX",
     when: "Jun to Aug 2024",
-    status: "volunteer",
+    status: "Volunteer",
     body: [
       "Sixteen hours a week for eight weeks. I gave bedside support during stroke and end of life cases, helping physicians and nurses with monitoring and care.",
       "I also checked more than 500 patient charts for accuracy and trained the incoming volunteers on sanitation, charting and equipment setup.",
@@ -40,7 +40,7 @@ const experience = [
 const goals = [
   {
     k: "Ambulance work",
-    v: "Once my Texas certification comes through, I want to get more hours on an ambulance.",
+    v: "Now that I’m certified in Texas, I’m looking for ambulance work I can fit around school.",
   },
   {
     k: "Clinical volunteering",
@@ -65,6 +65,9 @@ const goals = [
       keeps track of the clinical time I've done, what I'm working toward next, and what I expect
       to get out of it.
     </p>
+    <p>
+      For medical school, I want enough time around patients to understand what it takes to care for them on an ordinary day. Working with an ambulance crew lets me practice taking a history and explaining what I’m doing. Shadowing a physician would help me see how they make decisions and follow patients over time.
+    </p>
   </header>
 
   <section class="section" aria-labelledby="so-far">
@@ -88,20 +91,6 @@ const goals = [
         </article>
       ))
     }
-  </section>
-
-  <section class="section" aria-labelledby="next">
-    <h2 class="section-head" id="next">Next</h2>
-    <dl class="facts">
-      {
-        goals.map((g) => (
-          <div class="fact">
-            <dt>{g.k}</dt>
-            <dd>{g.v}</dd>
-          </div>
-        ))
-      }
-    </dl>
   </section>
 
   <section class="section" aria-labelledby="gain">
@@ -129,6 +118,20 @@ const goals = [
       for every step of the way.
     </p>
   </Reflection>
+
+  <section class="section" aria-labelledby="next">
+    <h2 class="section-head" id="next">Next</h2>
+    <dl class="facts">
+      {
+        goals.map((g) => (
+          <div class="fact">
+            <dt>{g.k}</dt>
+            <dd>{g.v}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
 
   <Contact lead="If you know of clinical volunteering or shadowing near campus, I'd like to hear about it." />
 </Base>
